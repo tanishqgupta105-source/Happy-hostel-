@@ -1,0 +1,6 @@
+{
+  "name": "Happy Stay Hostel",
+  "description": "Premium modern hostel & PG accommodation in Jabalpur near Shri Ram College, offering 20 AC suite rooms, 24-hour room service, high-speed Wi-Fi, and flexible day, hourly & monthly stays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-brand-wine: #280826;
+  --color-brand-plum: #380C35;
+  --color-brand-dark: #190518;
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-light: #F6E7B8;
+  --color-brand-gold-dark: #A88420;
+  --color-brand-cream: #FAF7F2;
+  --color-brand-sand: #F3ECE1;
+  --color-brand-card: #FFFFFF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Custom Gold Gradient Text & Borders */
+.gold-text-gradient {
+  background: linear-gradient(135deg, #F9E7B9 0%, #D4AF37 50%, #B3871E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-gradient {
+  border-image: linear-gradient(to right, #D4AF37, #F6E7B8, #D4AF37) 1;
+}
+
+/* Custom backdrop blur & shadows */
+.shadow-soft {
+  box-shadow: 0 10px 30px -10px rgba(40, 8, 38, 0.08);
+}
+
+.shadow-card {
+  box-shadow: 0 14px 38px -12px rgba(40, 8, 38, 0.12), 0 4px 12px -4px rgba(40, 8, 38, 0.06);
+}
+
+.shadow-hover {
+  box-shadow: 0 20px 40px -15px rgba(40, 8, 38, 0.2), 0 0 25px -5px rgba(212, 175, 55, 0.15);
+}
+
+/* Subtle image shimmer animation */
+@keyframes subtle-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+.animate-subtle {
+  animation: subtle-pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
